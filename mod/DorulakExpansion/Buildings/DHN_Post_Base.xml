@@ -1,0 +1,22 @@
+<NXUSTREAM2>
+  <NxuPhysicsCollection id="DHN" sdkVersion="285" nxuVersion="103">
+    <NxSceneDesc id="Post_Base">
+      <NxActorDesc id="part0" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="38 62.3 35.7">
+          <NxShapeDesc name="solid0">
+            <localPose>1 0 0 0 1 -0 0 0 1 -2.5 40.7 -31</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part1" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="26.9 71.39923 2">
+          <NxShapeDesc name="solid1">
+            <localPose>1 0 0 0 0.91317512 -0.40756742 0 0.40756742 0.91317512 -3.16 -85.984865 -26.32635</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+    </NxSceneDesc>
+  </NxuPhysicsCollection>
+</NXUSTREAM2>

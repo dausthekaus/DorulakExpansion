@@ -1,0 +1,62 @@
+<NXUSTREAM2>
+  <NxuPhysicsCollection id="DHN" sdkVersion="285" nxuVersion="103">
+    <NxSceneDesc id="Hall_Shell">
+      <NxActorDesc id="part0" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="2 100 54">
+          <NxShapeDesc name="solid0">
+            <localPose>1 0 0 0 1 -0 0 0 1 -104 78 59</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part1" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="2 100 54">
+          <NxShapeDesc name="solid1">
+            <localPose>1 0 0 0 1 -0 0 0 1 72 78 59</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part2" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="86 2 54">
+          <NxShapeDesc name="solid2">
+            <localPose>1 0 0 0 1 -0 0 0 1 -16 176 59</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part3" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="36 2.5 54">
+          <NxShapeDesc name="solid3">
+            <localPose>1 0 0 0 1 -0 0 0 1 -66 -20.5 59</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part4" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="36.5 2.5 54">
+          <NxShapeDesc name="solid4">
+            <localPose>1 0 0 0 1 -0 0 0 1 33.5 -20.5 59</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part5" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="13.5 2.5 37">
+          <NxShapeDesc name="solid5">
+            <localPose>1 0 0 0 1 -0 0 0 1 -16.5 -20.5 76</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part6" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="90 100 2">
+          <NxShapeDesc name="solid6">
+            <localPose>1 0 0 0 1 -0 0 0 1 -16 78 115</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+    </NxSceneDesc>
+  </NxuPhysicsCollection>
+</NXUSTREAM2>

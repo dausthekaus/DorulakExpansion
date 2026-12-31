@@ -1,0 +1,38 @@
+<NXUSTREAM2>
+  <NxuPhysicsCollection id="DHN" sdkVersion="285" nxuVersion="103">
+    <NxSceneDesc id="Hall_Room">
+      <NxActorDesc id="part0" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="2.5 3 25.5">
+          <NxShapeDesc name="solid0">
+            <localPose>1 0 0 0 1 -0 0 0 1 -62 32 30</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part1" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="2.5 3 25.5">
+          <NxShapeDesc name="solid1">
+            <localPose>1 0 0 0 1 -0 0 0 1 -62 121 30</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part2" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="2.5 3 25.5">
+          <NxShapeDesc name="solid2">
+            <localPose>1 0 0 0 1 -0 0 0 1 16 32 30</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part3" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="2.5 3 25.5">
+          <NxShapeDesc name="solid3">
+            <localPose>1 0 0 0 1 -0 0 0 1 16 121 30</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+    </NxSceneDesc>
+  </NxuPhysicsCollection>
+</NXUSTREAM2>

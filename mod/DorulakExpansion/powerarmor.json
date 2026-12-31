@@ -1,0 +1,29 @@
+{
+  "formatVersion": 1,
+  "armours": [{
+    "id": "dorulak_expansion.recovered",
+    "name": "Recovered Power Armor",
+    "torso": "10-DorulakExpansion.mod",
+    "gridWidth": 4,
+    "gridHeight": 4,
+    "energyCapacity": 2,
+    "strengthPercent": 10,
+    "pieceEnergy": {
+      "11-DorulakExpansion.mod": 1,
+      "12-DorulakExpansion.mod": 1,
+      "13-DorulakExpansion.mod": 1
+    },
+    "craftPieces": ["10-DorulakExpansion.mod", "11-DorulakExpansion.mod", "12-DorulakExpansion.mod", "13-DorulakExpansion.mod"],
+    "exclusiveCrafting": true
+  }, {
+    "id": "dorulak_expansion.raider",
+    "name": "Raider Power Armor",
+    "torso": "80-DorulakExpansion.mod",
+    "gridWidth": 3,
+    "gridHeight": 3,
+    "energyCapacity": 2,
+    "strengthPercent": 5,
+    "pieceEnergy": { "81-DorulakExpansion.mod": 1 }
+  }],
+  "modules": []
+}

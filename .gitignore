@@ -1,0 +1,8 @@
+tools/bin/
+tools/obj/
+*.zip
+placement/
+
+__pycache__/
+*.blend[0-9]*
+art/Review/Practice_Locker.mesh

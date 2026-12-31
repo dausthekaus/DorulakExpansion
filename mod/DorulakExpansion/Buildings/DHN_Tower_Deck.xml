@@ -1,0 +1,710 @@
+<NXUSTREAM2>
+  <NxuPhysicsCollection id="DHN" sdkVersion="285" nxuVersion="103">
+    <NxSceneDesc id="Tower_Deck">
+      <NxActorDesc id="part0" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="21.560291 1 1.5">
+          <NxShapeDesc name="solid0">
+            <localPose>1 0 0 0 1 -0 0 0 1 -16 -17 57.5</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part1" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="25.024393 1 1.5">
+          <NxShapeDesc name="solid1">
+            <localPose>1 0 0 0 1 -0 0 0 1 -16 -15 57.5</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part2" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="28.488494 1 1.5">
+          <NxShapeDesc name="solid2">
+            <localPose>1 0 0 0 1 -0 0 0 1 -16 -13 57.5</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part3" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="31.952596 1 1.5">
+          <NxShapeDesc name="solid3">
+            <localPose>1 0 0 0 1 -0 0 0 1 -16 -11 57.5</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part4" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="35.416698 1 1.5">
+          <NxShapeDesc name="solid4">
+            <localPose>1 0 0 0 1 -0 0 0 1 -16 -9 57.5</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part5" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="38.880799 1 1.5">
+          <NxShapeDesc name="solid5">
+            <localPose>1 0 0 0 1 -0 0 0 1 -16 -7 57.5</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part6" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="42.344901 1 1.5">
+          <NxShapeDesc name="solid6">
+            <localPose>1 0 0 0 1 -0 0 0 1 -16 -5 57.5</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part7" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="45.809002 1 1.5">
+          <NxShapeDesc name="solid7">
+            <localPose>1 0 0 0 1 -0 0 0 1 -16 -3 57.5</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part8" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="49.273104 1 1.5">
+          <NxShapeDesc name="solid8">
+            <localPose>1 0 0 0 1 -0 0 0 1 -16 -1 57.5</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part9" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="52.737206 1 1.5">
+          <NxShapeDesc name="solid9">
+            <localPose>1 0 0 0 1 -0 0 0 1 -16 1 57.5</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part10" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="54.848276 1 1.5">
+          <NxShapeDesc name="solid10">
+            <localPose>1 0 0 0 1 -0 0 0 1 -16 3 57.5</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part11" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="56.002976 1 1.5">
+          <NxShapeDesc name="solid11">
+            <localPose>1 0 0 0 1 -0 0 0 1 -16 5 57.5</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part12" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="57.157677 1 1.5">
+          <NxShapeDesc name="solid12">
+            <localPose>1 0 0 0 1 -0 0 0 1 -16 7 57.5</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part13" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="58.312377 1 1.5">
+          <NxShapeDesc name="solid13">
+            <localPose>1 0 0 0 1 -0 0 0 1 -16 9 57.5</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part14" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="59.467078 1 1.5">
+          <NxShapeDesc name="solid14">
+            <localPose>1 0 0 0 1 -0 0 0 1 -16 11 57.5</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part15" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="60.621778 1 1.5">
+          <NxShapeDesc name="solid15">
+            <localPose>1 0 0 0 1 -0 0 0 1 -16 13 57.5</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part16" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="61.776479 1 1.5">
+          <NxShapeDesc name="solid16">
+            <localPose>1 0 0 0 1 -0 0 0 1 -16 15 57.5</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part17" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="62.931179 1 1.5">
+          <NxShapeDesc name="solid17">
+            <localPose>1 0 0 0 1 -0 0 0 1 -16 17 57.5</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part18" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="64.08588 1 1.5">
+          <NxShapeDesc name="solid18">
+            <localPose>1 0 0 0 1 -0 0 0 1 -16 19 57.5</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part19" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="62.931179 1 1.5">
+          <NxShapeDesc name="solid19">
+            <localPose>1 0 0 0 1 -0 0 0 1 -18.309401 21 57.5</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part20" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="61.776479 1 1.5">
+          <NxShapeDesc name="solid20">
+            <localPose>1 0 0 0 1 -0 0 0 1 -20.618802 23 57.5</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part21" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="60.621778 1 1.5">
+          <NxShapeDesc name="solid21">
+            <localPose>1 0 0 0 1 -0 0 0 1 -22.928203 25 57.5</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part22" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="59.467078 1 1.5">
+          <NxShapeDesc name="solid22">
+            <localPose>1 0 0 0 1 -0 0 0 1 -25.237604 27 57.5</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part23" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="58.312377 1 1.5">
+          <NxShapeDesc name="solid23">
+            <localPose>1 0 0 0 1 -0 0 0 1 -27.547005 29 57.5</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part24" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="57.157677 1 1.5">
+          <NxShapeDesc name="solid24">
+            <localPose>1 0 0 0 1 -0 0 0 1 -29.856406 31 57.5</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part25" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="56.002976 1 1.5">
+          <NxShapeDesc name="solid25">
+            <localPose>1 0 0 0 1 -0 0 0 1 -32.165808 33 57.5</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part26" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="54.848276 1 1.5">
+          <NxShapeDesc name="solid26">
+            <localPose>1 0 0 0 1 -0 0 0 1 -34.475209 35 57.5</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part27" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="55.103252 1 1.5">
+          <NxShapeDesc name="solid27">
+            <localPose>1 0 0 0 1 -0 0 0 1 -34.896748 37 57.5</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part28" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="55.569559 1 1.5">
+          <NxShapeDesc name="solid28">
+            <localPose>1 0 0 0 1 -0 0 0 1 -34.430441 39 57.5</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part29" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="56.035867 1 1.5">
+          <NxShapeDesc name="solid29">
+            <localPose>1 0 0 0 1 -0 0 0 1 -33.964133 41 57.5</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part30" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="56.400731 1 1.5">
+          <NxShapeDesc name="solid30">
+            <localPose>1 0 0 0 1 -0 0 0 1 -33.599269 43 57.5</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part31" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="56.668681 1 1.5">
+          <NxShapeDesc name="solid31">
+            <localPose>1 0 0 0 1 -0 0 0 1 -33.331319 45 57.5</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part32" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="56.93663 1 1.5">
+          <NxShapeDesc name="solid32">
+            <localPose>1 0 0 0 1 -0 0 0 1 -33.06337 47 57.5</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part33" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="57.19379 1 1.5">
+          <NxShapeDesc name="solid33">
+            <localPose>1 0 0 0 1 -0 0 0 1 -32.80621 49 57.5</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part34" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="57.281278 1 1.5">
+          <NxShapeDesc name="solid34">
+            <localPose>1 0 0 0 1 -0 0 0 1 -32.718722 51 57.5</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part35" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="57.368767 1 1.5">
+          <NxShapeDesc name="solid35">
+            <localPose>1 0 0 0 1 -0 0 0 1 -32.631233 53 57.5</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part36" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="57.456256 1 1.5">
+          <NxShapeDesc name="solid36">
+            <localPose>1 0 0 0 1 -0 0 0 1 -32.543744 55 57.5</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part37" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="57.456256 1 1.5">
+          <NxShapeDesc name="solid37">
+            <localPose>1 0 0 0 1 -0 0 0 1 -32.543744 57 57.5</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part38" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="57.368767 1 1.5">
+          <NxShapeDesc name="solid38">
+            <localPose>1 0 0 0 1 -0 0 0 1 -32.631233 59 57.5</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part39" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="57.281278 1 1.5">
+          <NxShapeDesc name="solid39">
+            <localPose>1 0 0 0 1 -0 0 0 1 -32.718722 61 57.5</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part40" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="57.19379 1 1.5">
+          <NxShapeDesc name="solid40">
+            <localPose>1 0 0 0 1 -0 0 0 1 -32.80621 63 57.5</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part41" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="56.93663 1 1.5">
+          <NxShapeDesc name="solid41">
+            <localPose>1 0 0 0 1 -0 0 0 1 -33.06337 65 57.5</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part42" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="56.668681 1 1.5">
+          <NxShapeDesc name="solid42">
+            <localPose>1 0 0 0 1 -0 0 0 1 -33.331319 67 57.5</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part43" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="56.400731 1 1.5">
+          <NxShapeDesc name="solid43">
+            <localPose>1 0 0 0 1 -0 0 0 1 -33.599269 69 57.5</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part44" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="56.035867 1 1.5">
+          <NxShapeDesc name="solid44">
+            <localPose>1 0 0 0 1 -0 0 0 1 -33.964133 71 57.5</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part45" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="55.569559 1 1.5">
+          <NxShapeDesc name="solid45">
+            <localPose>1 0 0 0 1 -0 0 0 1 -34.430441 73 57.5</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part46" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="55.103252 1 1.5">
+          <NxShapeDesc name="solid46">
+            <localPose>1 0 0 0 1 -0 0 0 1 -34.896748 75 57.5</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part47" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="54.240211 1 1.5">
+          <NxShapeDesc name="solid47">
+            <localPose>1 0 0 0 1 -0 0 0 1 -35.083273 77 57.5</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part48" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="52.962653 1 1.5">
+          <NxShapeDesc name="solid48">
+            <localPose>1 0 0 0 1 -0 0 0 1 -35.20613 79 57.5</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part49" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="51.685095 1 1.5">
+          <NxShapeDesc name="solid49">
+            <localPose>1 0 0 0 1 -0 0 0 1 -35.328988 81 57.5</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part50" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="50.310748 1 1.5">
+          <NxShapeDesc name="solid50">
+            <localPose>1 0 0 0 1 -0 0 0 1 -35.548634 83 57.5</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part51" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="48.733398 1 1.5">
+          <NxShapeDesc name="solid51">
+            <localPose>1 0 0 0 1 -0 0 0 1 -35.971284 85 57.5</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part52" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="47.156048 1 1.5">
+          <NxShapeDesc name="solid52">
+            <localPose>1 0 0 0 1 -0 0 0 1 -36.393934 87 57.5</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part53" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="45.237854 1 1.5">
+          <NxShapeDesc name="solid53">
+            <localPose>1 0 0 0 1 -0 0 0 1 -37.157427 89 57.5</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part54" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="43.232355 1 1.5">
+          <NxShapeDesc name="solid54">
+            <localPose>1 0 0 0 1 -0 0 0 1 -38.008225 91 57.5</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part55" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="42.72392 1 1.5">
+          <NxShapeDesc name="solid55">
+            <localPose>1 0 0 0 1 -0 0 0 1 -37.36196 93 57.5</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part56" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="42.72392 1 1.5">
+          <NxShapeDesc name="solid56">
+            <localPose>1 0 0 0 1 -0 0 0 1 -36.207259 95 57.5</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part57" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="42.72392 1 1.5">
+          <NxShapeDesc name="solid57">
+            <localPose>1 0 0 0 1 -0 0 0 1 -35.052559 97 57.5</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part58" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="42.72392 1 1.5">
+          <NxShapeDesc name="solid58">
+            <localPose>1 0 0 0 1 -0 0 0 1 -33.897858 99 57.5</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part59" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="42.72392 1 1.5">
+          <NxShapeDesc name="solid59">
+            <localPose>1 0 0 0 1 -0 0 0 1 -32.743158 101 57.5</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part60" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="42.72392 1 1.5">
+          <NxShapeDesc name="solid60">
+            <localPose>1 0 0 0 1 -0 0 0 1 -31.588457 103 57.5</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part61" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="42.72392 1 1.5">
+          <NxShapeDesc name="solid61">
+            <localPose>1 0 0 0 1 -0 0 0 1 -30.433757 105 57.5</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part62" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="42.72392 1 1.5">
+          <NxShapeDesc name="solid62">
+            <localPose>1 0 0 0 1 -0 0 0 1 -29.279056 107 57.5</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part63" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="42.72392 1 1.5">
+          <NxShapeDesc name="solid63">
+            <localPose>1 0 0 0 1 -0 0 0 1 -28.124356 109 57.5</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part64" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="42.245735 1 1.5">
+          <NxShapeDesc name="solid64">
+            <localPose>1 0 0 0 1 -0 0 0 1 -26.49147 111 57.5</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part65" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="41.091035 1 1.5">
+          <NxShapeDesc name="solid65">
+            <localPose>1 0 0 0 1 -0 0 0 1 -24.182069 113 57.5</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part66" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="39.936334 1 1.5">
+          <NxShapeDesc name="solid66">
+            <localPose>1 0 0 0 1 -0 0 0 1 -21.872668 115 57.5</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part67" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="38.781634 1 1.5">
+          <NxShapeDesc name="solid67">
+            <localPose>1 0 0 0 1 -0 0 0 1 -19.563267 117 57.5</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part68" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="37.626933 1 1.5">
+          <NxShapeDesc name="solid68">
+            <localPose>1 0 0 0 1 -0 0 0 1 -17.253866 119 57.5</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part69" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="35.416698 1 1.5">
+          <NxShapeDesc name="solid69">
+            <localPose>1 0 0 0 1 -0 0 0 1 -16 121 57.5</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part70" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="31.952596 1 1.5">
+          <NxShapeDesc name="solid70">
+            <localPose>1 0 0 0 1 -0 0 0 1 -16 123 57.5</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part71" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="28.488494 1 1.5">
+          <NxShapeDesc name="solid71">
+            <localPose>1 0 0 0 1 -0 0 0 1 -16 125 57.5</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part72" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="25.024393 1 1.5">
+          <NxShapeDesc name="solid72">
+            <localPose>1 0 0 0 1 -0 0 0 1 -16 127 57.5</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part73" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="21.560291 1 1.5">
+          <NxShapeDesc name="solid73">
+            <localPose>1 0 0 0 1 -0 0 0 1 -16 129 57.5</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part74" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="0.625 3.5733855 6">
+          <NxShapeDesc name="solid74">
+            <localPose>0.90630779 0.42261826 -0 -0.42261826 0.90630779 -0 0 0 1 21.01722 38.738587 65</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part75" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="0.625 3.5733855 6">
+          <NxShapeDesc name="solid75">
+            <localPose>0.96592583 0.25881905 -0 -0.25881905 0.96592583 -0 0 0 1 23.452258 45.428799 65</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part76" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="0.625 3.5733855 6">
+          <NxShapeDesc name="solid76">
+            <localPose>0.9961947 0.087155743 -0 -0.087155743 0.9961947 -0 0 0 1 24.688559 52.440212 65</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part77" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="0.625 3.5733855 6">
+          <NxShapeDesc name="solid77">
+            <localPose>0.9961947 -0.087155743 0 0.087155743 0.9961947 -0 0 0 1 24.688559 59.559788 65</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part78" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="0.625 3.5733855 6">
+          <NxShapeDesc name="solid78">
+            <localPose>0.96592583 -0.25881905 0 0.25881905 0.96592583 -0 0 0 1 23.452258 66.571201 65</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part79" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="0.625 3.5733855 6">
+          <NxShapeDesc name="solid79">
+            <localPose>0.90630779 -0.42261826 0 0.42261826 0.90630779 -0 0 0 1 21.01722 73.261413 65</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part80" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="0.625 3.5733855 6">
+          <NxShapeDesc name="solid80">
+            <localPose>0.81915204 -0.57357644 0 0.57357644 0.81915204 -0 0 0 1 17.457432 79.427146 65</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part81" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="0.625 3.5733855 6">
+          <NxShapeDesc name="solid81">
+            <localPose>0.70710678 -0.70710678 0 0.70710678 0.70710678 -0 0 0 1 12.881057 84.881057 65</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part82" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="0.625 3.5733855 6">
+          <NxShapeDesc name="solid82">
+            <localPose>0.57357644 -0.81915204 0 0.81915204 0.57357644 -0 0 0 1 7.427146 89.457432 65</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part83" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="16.5 0.625 6">
+          <NxShapeDesc name="solid83">
+            <localPose>0.8660254 0.5 -0 -0.5 0.8660254 -0 0 0 1 33.796461 27.25 65</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part84" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="32 20 1.5">
+          <NxShapeDesc name="solid84">
+            <localPose>1 0 0 0 1 -0 0 0 1 -16 -38 57.5</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part85" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="31 0.75 6">
+          <NxShapeDesc name="solid85">
+            <localPose>1 0 0 0 1 -0 0 0 1 -16 -57 65</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part86" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="0.75 20.5 6">
+          <NxShapeDesc name="solid86">
+            <localPose>1 0 0 0 1 -0 0 0 1 -47 -36.5 65</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+      <NxActorDesc id="part87" hasBody="false">
+        <globalPose>1 0 0 0 1 0 0 0 1 0 0 0</globalPose>
+        <NxBoxShapeDesc dimensions="0.75 20.5 6">
+          <NxShapeDesc name="solid87">
+            <localPose>1 0 0 0 1 -0 0 0 1 15 -36.5 65</localPose>
+          </NxShapeDesc>
+        </NxBoxShapeDesc>
+      </NxActorDesc>
+    </NxSceneDesc>
+  </NxuPhysicsCollection>
+</NXUSTREAM2>
